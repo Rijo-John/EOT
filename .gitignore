@@ -16,6 +16,7 @@
 /public/hot
 /storage/*.key
 /storage/pail
+/storage/framework/views/
 /vendor
 Homestead.json
 Homestead.yaml
